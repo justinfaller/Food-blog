@@ -1,0 +1,41 @@
+body{
+    
+    background-image: url(images/image.png);
+    background-size: cover;  
+    background-position: center;  
+    background-attachment: fixed; 
+    overflow: hidden;
+     margin: 0;
+     overflow-x: hidden;
+     font-family: 'Lucida Sans';
+    
+ }
+ .userdata{
+    position: relative;
+    top: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    font-size: 30px;
+ }
+ #userdata{
+    display: flex;
+    flex-direction: column;
+    background-color: tan;
+    align-items: left;
+    padding:20px;
+
+    
+    border-style: solid;
+    border-color: rgb(105, 43, 43);
+    border-width: 8px;
+    border-radius: 15px 15px 15px 15px;;
+ }
+.links{
+    display: grid;
+    grid-gap: 20px;
+    grid-template-columns: 1 2;
+    margin-top: 15px;
+ }
